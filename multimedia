@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multimedia Page - Ocean Exploration</title>
+</head>
+<body>
+
+    <h1>Multimedia Page: Ocean Exploration</h1>
+
+    <h3>Featured Video: Deep Sea Adventures</h3>
+    <iframe width="560" height="315" 
+        src="https://www.google.com/embed/Wg0WJxwPnqQ" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+
+    <h3>Audio: Sounds of the Ocean</h3>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <p>
+        This video titled <b>"Deep Sea Adventures"</b> explores the fascinating world beneath the ocean surface,
+        revealing amazing marine creatures, underwater landscapes, and scientific research. 
+        The audio <i>"Sounds of the Ocean"</i> adds a relaxing and immersive experience of ocean life.
+    </p>
+
+    <p>
+        <a href="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" download>
+            Click here to download the ocean audio
+        </a>
+    </p>
+
+</body>
+</html>
